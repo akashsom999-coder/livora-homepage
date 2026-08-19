@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Livora — Find the right people for the life you want.</title>
+<meta name="description" content="Livora helps you discover compatible roommates, cooks, and household help based on location, budget, and lifestyle fit.">
+
+<!-- Fonts: Fraunces (display, warm serif) + Inter (body/UI) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#top" class="nav__logo" id="logo" aria-label="Livora home">Livora</a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#top">Home</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#features">Features</a>
+      <a href="#discover">Discover</a>
+    </nav>
+
+    <div class="nav__actions">
+      <a href="#discover" class="btn btn--primary btn--sm">Get Started</a>
+      <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#top">Home</a>
+    <a href="#how-it-works">How It Works</a>
+    <a href="#features">Features</a>
+    <a href="#discover">Discover</a>
+    <a href="#discover" class="btn btn--primary btn--block">Get Started</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero__bg" aria-hidden="true">
+    <div class="hero__grid"></div>
+    <div class="hero__glow hero__glow--a"></div>
+    <div class="hero__glow hero__glow--b"></div>
+  </div>
+
+  <div class="hero__inner">
+    <div class="hero__copy reveal-in">
+      <p class="eyebrow">Compatibility, not just proximity</p>
+      <h1 class="hero__headline">Find the right people for the life you want.</h1>
+      <p class="hero__sub">Discover compatible roommates, trusted household services, and people who fit your lifestyle — based on where you live, what you need, and what matters to you.</p>
+      <div class="hero__ctas">
+        <button class="btn btn--primary btn--lg" id="hero-cta">Find Your Match</button>
+        <a href="#showcase" class="btn btn--ghost btn--lg">Explore Livora</a>
+      </div>
+    </div>
+
+    <div class="hero__stage">
+      <!-- Floating micro-cards -->
+      <div class="float-card float-card--1" aria-hidden="true">
+        <span class="ring ring--sm"><svg viewBox="0 0 36 36"><circle class="ring__track" cx="18" cy="18" r="15.5"/><circle class="ring__fill" cx="18" cy="18" r="15.5" style="--pct:94"/></svg><strong>94%</strong></span>
+        <div><p class="float-card__title">Compatibility</p><p class="float-card__sub">Lifestyle match</p></div>
+      </div>
+
+      <div class="float-card float-card--2" aria-hidden="true">
+        <div class="float-card__icon">₹</div>
+        <div><p class="float-card__title">₹8,000</p><p class="float-card__sub">Budget match</p></div>
+      </div>
+
+      <div class="float-card float-card--3" aria-hidden="true">
+        <div class="float-card__icon">◎</div>
+        <div><p class="float-card__title">Delhi</p><p class="float-card__sub">Nearby &amp; relevant</p></div>
+      </div>
+
+      <!-- 3D Dashboard mockup -->
+      <div class="mockup-wrap" id="mockup-wrap">
+        <div class="mockup" id="mockup">
+          <div class="mockup__bar">
+            <div class="mockup__dots"><span></span><span></span><span></span></div>
+            <div class="mockup__title">Livora</div>
+          </div>
+
+          <div class="mockup__body">
+            <p class="mockup__label">Find your match</p>
+
+            <div class="mockup__filters" aria-hidden="true">
+              <div class="mockup__filter"><span>Location</span><strong>Delhi</strong></div>
+              <div class="mockup__filter"><span>Budget</span><strong>₹8,000</strong></div>
+              <div class="mockup__filter"><span>Looking for</span><strong>Roommate</strong></div>
+            </div>
+
+            <button class="mockup__cta" id="mockup-search-btn">Find Your Match</button>
+
+            <p class="mockup__status" id="mockup-status">Recommended for you</p>
+
+            <div class="mockup__cards" id="mockup-cards">
+              <div class="profile-card">
+                <div class="profile-card__avatar" style="background:linear-gradient(135deg,#8B5FA8,#5B3B7C)">R</div>
+                <div class="profile-card__info">
+                  <p class="profile-card__name">Rahul</p>
+                  <p class="profile-card__loc">Delhi</p>
+                </div>
+                <span class="ring ring--sm"><svg viewBox="0 0 36 36"><circle class="ring__track" cx="18" cy="18" r="15.5"/><circle class="ring__fill" cx="18" cy="18" r="15.5" style="--pct:94"/></svg><strong>94%</strong></span>
+                <button class="profile-card__link" type="button" data-profile="Rahul">View Profile →</button>
+              </div>
+              <div class="profile-card">
+                <div class="profile-card__avatar" style="background:linear-gradient(135deg,#E8A33D,#C97B2E)">P</div>
+                <div class="profile-card__info">
+                  <p class="profile-card__name">Priya</p>
+                  <p class="profile-card__loc">Delhi</p>
+                </div>
+                <span class="ring ring--sm"><svg viewBox="0 0 36 36"><circle class="ring__track" cx="18" cy="18" r="15.5"/><circle class="ring__fill" cx="18" cy="18" r="15.5" style="--pct:89"/></svg><strong>89%</strong></span>
+                <button class="profile-card__link" type="button" data-profile="Priya">View Profile →</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <p class="hero__note">Interface shown uses example data to demonstrate how Livora works.</p>
+</section>
+
+<!-- ============ CREDIBILITY LINE ============ -->
+<section class="credibility">
+  <p class="reveal-in">Designed around compatibility, not just proximity.</p>
+</section>
+
+<!-- ============ PRODUCT SHOWCASE ============ -->
+<section class="showcase" id="showcase">
+  <div class="section__head reveal-in">
+    <p class="eyebrow">The product</p>
+    <h2>See Livora in action.</h2>
+  </div>
+
+  <div class="showcase__stage reveal-in">
+    <div class="showcase__panel showcase__panel--back" aria-hidden="true">
+      <div class="showcase__row"><span>Anita</span><span class="tag">Cook · Delhi</span></div>
+      <div class="showcase__row"><span>Karan</span><span class="tag">Roommate · Delhi</span></div>
+    </div>
+
+    <div class="showcase__panel showcase__panel--main">
+      <div class="showcase__toolbar">
+        <label class="showcase__search"><span aria-hidden="true">⌕</span><input id="showcase-search" type="search" placeholder="Search by name or city…" aria-label="Search showcase profiles"></label>
+        <div class="showcase__filters">
+          <button class="chip chip--active" type="button" data-showcase-type="Roommate">Roommate</button>
+          <button class="chip" type="button" data-showcase-type="Cook">Cook</button>
+          <button class="chip" type="button" data-showcase-type="Maid">Maid</button>
+        </div>
+      </div>
+
+      <div class="showcase__grid">
+        <article class="match-card" data-showcase-type="Roommate" data-profile="Rahul">
+          <div class="match-card__top">
+            <div class="profile-card__avatar" style="background:linear-gradient(135deg,#8B5FA8,#5B3B7C)">R</div>
+            <span class="ring ring--md"><svg viewBox="0 0 36 36"><circle class="ring__track" cx="18" cy="18" r="15.5"/><circle class="ring__fill" cx="18" cy="18" r="15.5" style="--pct:94"/></svg><strong>94%</strong></span>
+          </div>
+          <p class="match-card__name">Rahul</p>
+          <p class="match-card__meta">Delhi · ₹8,000 budget</p>
+          <p class="match-card__desc">Non-smoker, early riser, works from home three days a week.</p>
+          <button class="btn btn--outline btn--sm profile-trigger" type="button" data-profile="Rahul">View Profile →</button>
+        </article>
+
+        <article class="match-card" data-showcase-type="Roommate" data-profile="Priya">
+          <div class="match-card__top">
+            <div class="profile-card__avatar" style="background:linear-gradient(135deg,#E8A33D,#C97B2E)">P</div>
+            <span class="ring ring--md"><svg viewBox="0 0 36 36"><circle class="ring__track" cx="18" cy="18" r="15.5"/><circle class="ring__fill" cx="18" cy="18" r="15.5" style="--pct:89"/></svg><strong>89%</strong></span>
+          </div>
+          <p class="match-card__name">Priya</p>
+          <p class="match-card__meta">Delhi · ₹7,500 budget</p>
+          <p class="match-card__desc">Vegetarian household, quiet evenings, has a small dog.</p>
+          <button class="btn btn--outline btn--sm profile-trigger" type="button" data-profile="Priya">View Profile →</button>
+        </article>
+
+        <article class="match-card" data-showcase-type="Roommate" data-profile="Aman">
+          <div class="match-card__top">
+            <div class="profile-card__avatar" style="background:linear-gradient(135deg,#6E4E92,#3D2A5A)">A</div>
+            <span class="ring ring--md"><svg viewBox="0 0 36 36"><circle class="ring__track" cx="18" cy="18" r="15.5"/><circle class="ring__fill" cx="18" cy="18" r="15.5" style="--pct:82"/></svg><strong>82%</strong></span>
+          </div>
+          <p class="match-card__name">Aman</p>
+          <p class="match-card__meta">Delhi · ₹9,000 budget</p>
+          <p class="match-card__desc">Night-shift schedule, tidy, prefers a shared kitchen setup.</p>
+          <button class="btn btn--outline btn--sm profile-trigger" type="button" data-profile="Aman">View Profile →</button>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURES ============ -->
+<section class="features" id="features">
+  <div class="section__head reveal-in">
+    <p class="eyebrow">Why Livora</p>
+    <h2>Everything you need to find the right fit.</h2>
+  </div>
+
+  <div class="features__grid">
+    <article class="feature-card reveal-in">
+      <div class="feature-card__icon">
+        <svg viewBox="0 0 40 40" fill="none"><circle cx="14" cy="16" r="6" stroke="currentColor" stroke-width="2"/><circle cx="27" cy="16" r="6" stroke="currentColor" stroke-width="2"/><path d="M6 32c1-5 4.5-8 8-8s7 3 8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M19 32c1-5 4.5-8 8-8s7 3 8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </div>
+      <h3>Smart Matching</h3>
+      <p>Discover people based on compatibility rather than simple proximity.</p>
+    </article>
+
+    <article class="feature-card reveal-in">
+      <div class="feature-card__icon">
+        <svg viewBox="0 0 40 40" fill="none"><path d="M20 6c-7 0-12 5.4-12 12 0 8.5 12 16 12 16s12-7.5 12-16c0-6.6-5-12-12-12Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="20" cy="18" r="4" stroke="currentColor" stroke-width="2"/></svg>
+      </div>
+      <h3>Location Based</h3>
+      <p>Find relevant options around your preferred location.</p>
+    </article>
+
+    <article class="feature-card reveal-in">
+      <div class="feature-card__icon">
+        <svg viewBox="0 0 40 40" fill="none"><rect x="7" y="12" width="26" height="18" rx="3" stroke="currentColor" stroke-width="2"/><path d="M7 18h26" stroke="currentColor" stroke-width="2"/><path d="M13 24h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </div>
+      <h3>Budget Friendly</h3>
+      <p>Explore choices according to your budget and requirements.</p>
+    </article>
+
+    <article class="feature-card reveal-in">
+      <div class="feature-card__icon">
+        <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="14" r="6" stroke="currentColor" stroke-width="2"/><path d="M9 33c1.5-7 5.5-11 11-11s9.5 4 11 11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M27 10.5c2 .6 3.3 2.3 3.3 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </div>
+      <h3>Better Profiles</h3>
+      <p>Understand preferences, requirements and compatibility before connecting.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="how" id="how-it-works">
+  <div class="section__head reveal-in">
+    <p class="eyebrow">The process</p>
+    <h2>Find your match in three simple steps.</h2>
+  </div>
+
+  <div class="how__timeline">
+    <div class="how__step reveal-in">
+      <span class="ring ring--lg" aria-hidden="true"><svg viewBox="0 0 64 64"><circle class="ring__track" cx="32" cy="32" r="27"/><circle class="ring__fill" cx="32" cy="32" r="27" style="--pct:33"/></svg><strong>01</strong></span>
+      <h3>Create your profile</h3>
+      <p>Tell Livora about your location, budget and preferences.</p>
+    </div>
+
+    <div class="how__step reveal-in">
+      <span class="ring ring--lg" aria-hidden="true"><svg viewBox="0 0 64 64"><circle class="ring__track" cx="32" cy="32" r="27"/><circle class="ring__fill" cx="32" cy="32" r="27" style="--pct:66"/></svg><strong>02</strong></span>
+      <h3>Discover compatible matches</h3>
+      <p>Explore people and services that fit your requirements.</p>
+    </div>
+
+    <div class="how__step reveal-in">
+      <span class="ring ring--lg" aria-hidden="true"><svg viewBox="0 0 64 64"><circle class="ring__track" cx="32" cy="32" r="27"/><circle class="ring__fill" cx="32" cy="32" r="27" style="--pct:100"/></svg><strong>03</strong></span>
+      <h3>Connect</h3>
+      <p>Choose a suitable match and take the next step.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INTERACTIVE MATCH DEMO ============ -->
+<section class="demo" id="discover">
+  <div class="section__head reveal-in">
+    <p class="eyebrow">Try it</p>
+    <h2>See how matching could work for you.</h2>
+    <p class="section__sub">Change the filters below — this is a front-end demonstration using example profiles, not a live search.</p>
+  </div>
+
+  <div class="demo__panel reveal-in">
+    <div class="demo__controls">
+      <label class="demo__field">
+        <span>Location</span>
+        <select id="demo-location">
+          <option value="Delhi">Delhi</option>
+          <option value="Mumbai">Mumbai</option>
+          <option value="Bengaluru">Bengaluru</option>
+          <option value="Pune">Pune</option>
+        </select>
+      </label>
+
+      <label class="demo__field">
+        <span>Looking for</span>
+        <select id="demo-type">
+          <option value="Roommate">Roommate</option>
+          <option value="Cook">Cook</option>
+          <option value="Maid">Maid</option>
+        </select>
+      </label>
+
+      <label class="demo__field demo__field--range">
+        <span>Budget: <strong id="demo-budget-label">₹5,000 – ₹15,000</strong></span>
+        <input type="range" id="demo-budget" min="3000" max="20000" step="500" value="12000" aria-label="Maximum budget">
+      </label>
+    </div>
+
+    <div class="demo__results" id="demo-results" aria-live="polite">
+      <!-- populated by script.js -->
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="final-cta">
+  <div class="final-cta__bg" aria-hidden="true"></div>
+  <div class="final-cta__inner reveal-in">
+    <h2>Your next great match could be closer than you think.</h2>
+    <p>Start exploring people and services that fit the way you live.</p>
+    <button class="btn btn--primary btn--lg" id="final-cta-btn">Find Your Match</button>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <p class="footer__logo" id="footer-logo">Livora</p>
+      <p class="footer__tagline">A smarter way to discover people and services that fit your needs.</p>
+    </div>
+
+    <div class="footer__col">
+      <p class="footer__heading">Product</p>
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#discover">Discover</a>
+    </div>
+
+    <div class="footer__col">
+      <p class="footer__heading">Company</p>
+          <a href="#features">About</a>
+          <a href="#discover">Contact</a>
+    </div>
+
+    <div class="footer__col">
+      <p class="footer__heading">Legal</p>
+      <button class="footer__link info-trigger" type="button" data-info="Privacy">Privacy</button>
+      <button class="footer__link info-trigger" type="button" data-info="Terms">Terms</button>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <p>© 2026 Livora</p>
+  </div>
+</footer>
+
+<dialog class="profile-dialog" id="profile-dialog" aria-labelledby="dialog-title">
+  <button class="profile-dialog__close" id="dialog-close" type="button" aria-label="Close dialog">×</button>
+  <div class="profile-dialog__avatar" id="dialog-avatar" aria-hidden="true">R</div>
+  <p class="eyebrow" id="dialog-eyebrow">Compatible match</p>
+  <h2 id="dialog-title">Rahul</h2>
+  <p class="profile-dialog__meta" id="dialog-meta">Delhi · 94% match</p>
+  <p class="profile-dialog__body" id="dialog-body">Non-smoker, early riser, works from home three days a week.</p>
+  <button class="btn btn--primary" id="dialog-action" type="button">Start a conversation</button>
+</dialog>
+
+<div class="easter-egg" id="easter-egg" role="status" aria-live="polite">You found the Livora secret ✨</div>
+
+<script src="script.js"></script>
+</body>
+</html>
